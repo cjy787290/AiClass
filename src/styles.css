@@ -51,7 +51,7 @@ button {
   position: absolute;
   inset: -24px;
   z-index: -1;
-  background: url("../content/home/background/魔法教室宣傳圖.png") center / cover no-repeat;
+  background: url("../content/home/optimized/classroom.webp") center / cover no-repeat;
   opacity: .55;
   filter: blur(4px);
   pointer-events: none;
@@ -62,12 +62,12 @@ button {
   width: min(106vw, 188.344vh);
   aspect-ratio: 1672 / 941;
   background-color: transparent;
-  background-image: url("../content/home/background/魔法科技風_軟木塞.svg");
+  background-image: url("../content/home/optimized/board.webp");
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
   overflow: hidden;
-  will-change: transform, filter;
+  will-change: transform;
   animation: cork-board-float 7s ease-in-out infinite;
 }
 

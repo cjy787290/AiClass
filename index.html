@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>互動式課程布告欄 Demo</title>
+    <link rel="preload" as="image" href="./content/home/optimized/board.webp" fetchpriority="high" />
     <link rel="stylesheet" href="./src/styles.css" />
   </head>
   <body>
@@ -11,13 +12,13 @@
       <section id="board-screen" class="screen board-screen is-active" aria-label="課程布告欄">
         <div class="cork-board">
           <div class="board-header">
-            <h1><img class="board-title-image" src="./content/home/photos/115年度新人訓練.svg" alt="115年度新人訓練" /></h1>
-            <img class="board-title-pin" src="./content/home/photos/綠色圖釘.svg" alt="" aria-hidden="true" />
+            <h1><img class="board-title-image" src="./content/home/optimized/title.webp" width="1672" height="941" decoding="async" fetchpriority="high" alt="115年度新人訓練" /></h1>
+            <img class="board-title-pin" src="./content/home/photos/綠色圖釘.svg" width="512" height="512" alt="" aria-hidden="true" />
           </div>
 
           <button class="photo-card photo-review" data-action="review" aria-label="文字魔法變簡報">
             <span class="pin"></span>
-            <img src="./content/home/photos/文字魔法變簡報.svg" alt="莉莉亞娜與鯊鯊用魔法將文字變成簡報" />
+            <img src="./content/home/optimized/review.webp" width="1672" height="941" decoding="async" alt="莉莉亞娜與鯊鯊用魔法將文字變成簡報" />
             <span class="photo-dialog dialog-review-left">大家都很努力學習喔！</span>
             <span class="photo-dialog dialog-review-right">我也是！</span>
             <span class="speech-bubble">文字魔法變簡報</span>
@@ -25,7 +26,7 @@
 
           <button class="photo-card photo-outlook" data-action="outlook" aria-label="圖文玩出簡報力">
             <span class="pin"></span>
-            <img src="./content/home/photos/圖文玩出簡報力.svg" alt="圖文玩出簡報力" />
+            <img src="./content/home/optimized/outlook.webp" width="1672" height="941" decoding="async" alt="圖文玩出簡報力" />
             <span class="photo-dialog dialog-review-left">這次換我！</span>
             <span class="photo-dialog dialog-review-right">加油唷！！</span>
             <span class="speech-bubble">圖文玩出簡報力</span>
@@ -33,7 +34,7 @@
 
           <button class="photo-card photo-other" data-action="other" aria-label="創意應用分享">
             <span class="pin"></span>
-            <img src="./content/home/photos/創意應用分享.svg" alt="創意應用分享" />
+            <img src="./content/home/optimized/other.webp" width="1672" height="941" decoding="async" alt="創意應用分享" />
             <span class="photo-dialog dialog-review-left">還有很多應用呢！</span>
             <span class="photo-dialog dialog-other-center">啊拉拉拉！</span>
             <span class="speech-bubble">創意應用分享</span>
